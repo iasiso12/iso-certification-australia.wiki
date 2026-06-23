@@ -50,4 +50,4 @@ A well-structured ISO 45001 training program can significantly improve implement
 
 Final Thoughts
 
-[[iso 45001 training(url)](https://iasiso-australia.com/iso-45001-internal-auditor-training-in-australia/) is a valuable tool for organizations seeking to improve occupational health and safety management. By investing in ISO 45001 training, businesses can reduce workplace risks, strengthen compliance, and create a safer and healthier work environment for all employees.
+[iso 45001 training](https://iasiso-australia.com/iso-45001-internal-auditor-training-in-australia/) is a valuable tool for organizations seeking to improve occupational health and safety management. By investing in ISO 45001 training, businesses can reduce workplace risks, strengthen compliance, and create a safer and healthier work environment for all employees.
